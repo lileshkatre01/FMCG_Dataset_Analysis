@@ -1,0 +1,7 @@
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Large datasets (>100MB)
+fmcg_sales_3years_1M_rows.csv
